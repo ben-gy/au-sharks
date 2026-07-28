@@ -1,0 +1,11 @@
+{
+  "name": "au-sharks-pipeline",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Data pipeline for au-sharks — fetches and reconciles the Australian Shark-Incident Database. No runtime dependencies.",
+  "scripts": {
+    "collect": "node collect.mjs",
+    "aggregate": "node aggregate.mjs"
+  }
+}

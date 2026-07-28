@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://au-sharks.benrichardson.dev/sitemap.xml
